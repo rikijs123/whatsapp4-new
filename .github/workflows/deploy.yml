@@ -22,16 +22,16 @@ jobs:
 
       - name: Install dependencies
         run: |
-          cd two-friend-chat-verified-admin/client
+          cd client
           npm install --legacy-peer-deps
 
       - name: Build project
         run: |
-          cd two-friend-chat-verified-admin/client
+          cd client
           npm run build
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./two-friend-chat-verified-admin/client/dist
+          publish_dir: ./client/dist
